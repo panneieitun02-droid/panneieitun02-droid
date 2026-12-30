@@ -1,107 +1,185 @@
+
 <div align="center">
-<img src="banner.svg" width="100%" alt="Animated terminal and computer network">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:ff2d95&height=200&section=header&text=Pann%20Ei%20Ei%20Tun&fontColor=ffffff&fontSize=52&animation=fadeIn" width="100%" alt="Pann Ei Ei Tun">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=FF2D95&background=000000&center=true&vCenter=true&width=600&height=50&lines=Computer+Science+Student;Network+%26+Security+at+UTM;Educator+and+Youth+Leader" alt="Computer Science student, Network and Security at UTM, educator and youth leader">
+<!-- ANIMATED HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080609,50:5C1745,100:FF3B9D&height=200&section=header&text=HELLO,%20WORLD!&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20my%20digital%20universe&descAlignY=60&descSize=16"/>
 
-<p>
-<a href="#-about-me"><img src="https://img.shields.io/badge/About-ff2d95?style=for-the-badge" alt="About"></a>
-<a href="#-skills"><img src="https://img.shields.io/badge/Skills-000000?style=for-the-badge" alt="Skills"></a>
-<a href="#-experience"><img src="https://img.shields.io/badge/Experience-ff2d95?style=for-the-badge" alt="Experience"></a>
-<a href="#-achievements"><img src="https://img.shields.io/badge/Achievements-000000?style=for-the-badge" alt="Achievements"></a>
-<a href="#-contact"><img src="https://img.shields.io/badge/Contact-ff2d95?style=for-the-badge" alt="Contact"></a>
-</p>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=FF3B9D&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Pann+Ei+Ei+Tun+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%92%BB;Cybersecurity+Enthusiast+%F0%9F%94%90;Future+Security+Analyst+%F0%9F%9A%80;Learning.+Building.+Securing.+%E2%9C%A8" alt="Typing SVG"/>
+
+<br/><br/>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-FF3B9D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+<img src="https://img.shields.io/badge/LinkedIn-FF3B9D?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-FF3B9D?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
 </div>
 
-<h2>👩‍💻 About Me</h2>
-<p>I'm a Computer Science student specialising in <b>Computer Network and Security</b> at Universiti Teknologi Malaysia (UTM). I enjoy teaching, leadership development and cross-cultural collaboration.</p>
-<p>📍 Johor Bahru, Malaysia</p>
+---
 
-<details>
-<summary><b>🎓 Education (click to open)</b></summary>
-<ul>
-  <li><b>UTM:</b> Bachelor of Computer Science (Computer Network &amp; Security), current</li>
-  <li><b>Albukhary International University (AIU):</b> Foundation Studies, 2025</li>
-  <li><b>BEHS 1 Mingalar Taung Nyunt:</b> High School, 2020</li>
-</ul>
-</details>
+<h2 align="center">
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+  ABOUT ME
+</h2>
 
-<h2>💻 Skills</h2>
-<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css&theme=dark" alt="C, C++, Python, Java, HTML and CSS"></p>
-<ul>
-  <li><b>Networking:</b> basic computer networking</li>
-  <li><b>Tools:</b> Microsoft Office, Zoom, Google Meet, Cisco Webex</li>
-  <li><b>People:</b> public speaking, mentoring, event coordination, teamwork, problem solving</li>
-</ul>
-<details>
-<summary><b>🗣️ Languages</b></summary>
-<p>Burmese (native) · English (advanced) · Korean (intermediate) · Malay (basic)</p>
-</details>
+```python
+class Developer:
 
-<h2>💼 Experience</h2>
-<details>
-<summary><b>👩‍🏫 Freelance English Teacher, 2020–2026</b></summary>
-<ul>
-  <li>Taught speaking, grammar, pronunciation and IELTS-style conversation</li>
-  <li>Adapted lessons to each student's level, one-to-one and in groups</li>
-</ul>
-</details>
+    def __init__(self):
+        self.name = "Pann Ei Ei Tun"
+        self.university = "Universiti Teknologi Malaysia"
+        self.degree = "Bachelor of Computer Science"
+        self.specialization = "Computer Network and Security"
+        self.career_goal = "Security Analyst"
 
-<details>
-<summary><b>🤝 Sales Manager, Osaka Optical, 2020–2024</b></summary>
-<ul>
-  <li>Managed customer service and client relationships</li>
-  <li>Supervised sales, inventory coordination and daily operations</li>
-</ul>
-</details>
+    def interests(self):
+        return [
+            "Cybersecurity",
+            "Computer Networking",
+            "Web Development",
+            "Software Engineering",
+            "Continuous Learning"
+        ]
 
-<details>
-<summary><b>🌐 Volunteering</b></summary>
-<ul>
-  <li><b>Volunteer Teacher,</b> AIU (2024–2025)</li>
-  <li><b>Event Management Representative,</b> AIU Myanmar Student Association (2024–2025)</li>
-  <li><b>Committee Member,</b> ASEAN Youth Camp, IAB (2025)</li>
-  <li><b>Coaching Assistant,</b> presentation workshops for Malaysian STEM students (2025)</li>
-  <li><b>English Conversation Club,</b> American Center Yangon (2023)</li>
-</ul>
-</details>
+    def motto(self):
+        return "Think. Code. Secure. Repeat."
 
-<details>
-<summary><b>🚀 Programmes and Certificates</b></summary>
-<ul>
-  <li>ASEAN Student Mobility Programme, AEF (2025)</li>
-  <li>ASEAN Youth Camp, IAB (2025)</li>
-  <li>Youth Entrepreneurship Program, American Center Yangon (2024)</li>
-  <li>College and Career Readiness, University of Taxila (2024)</li>
-  <li>Essential Skills for Business Career, Strategy First University (2023)</li>
-</ul>
-</details>
+me = Developer()
+```
 
-<h2>🏆 Achievements</h2>
-<ul>
-  <li>🥈 Second Place, Future Innovators Challenge</li>
-  <li>🥈 Second Place, Final Year Project</li>
-  <li>⭐ Dean's List, Foundation Studies</li>
-  <li>⭐ Best Student of the Year (2019–2020)</li>
-</ul>
-<details>
-<summary><b>🎁 Scholarships</b></summary>
-<ul>
-  <li>Albukhary Foundation Scholarship</li>
-  <li>Islamic Development Bank (IsDB) Scholarship</li>
-  <li>Türkiye Bursları Scholarship</li>
-</ul>
-</details>
-
-<h2>📊 GitHub Statistics</h2>
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=000000&title_color=ff2d95&icon_color=ff2d95&text_color=ffffff" alt="GitHub statistics">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&bg_color=000000&title_color=ff2d95&text_color=ffffff" alt="Most used languages">
+  I'm a Computer Science student passionate about technology,
+  cybersecurity, and building meaningful digital solutions.
+  <br/><br/>
+  Currently exploring the world of network security,
+  programming, and web development while continuously
+  challenging myself to become a better developer.
 </p>
 
-<h2>📡 Contact</h2>
-<p align="center">
-<a href="mailto:panneieitun4002@gmail.com"><img src="https://img.shields.io/badge/Email_me-ff2d95?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
-</p>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff2d95,100:000000&height=120&section=footer" width="100%" alt="">
+<h2 align="center">⚡ MY TECH STACK ⚡</h2>
+
+<div align="center">
+
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java&theme=dark" />
+
+### 🌐 Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" />
+
+### 🛠️ Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
+
+</div>
+
+---
+
+<h2 align="center">🔐 AREAS OF INTEREST</h2>
+
+<div align="center">
+
+| 🖤 Domain | 💗 What I'm Exploring |
+|:---:|:---|
+| Cybersecurity | Security fundamentals & secure practices |
+| Networking | Network protocols & infrastructure |
+| Programming | C, C++, Python & Java |
+| Web Development | Frontend development |
+| Problem Solving | Logical thinking & algorithmic skills |
+
+</div>
+
+---
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_1&theme=radical&bg_color=080609&title_color=FF3B9D&icon_color=FF8BC2&text_color=FFFFFF&border_color=FF3B9D" />
+</a>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_PROJECT_2&theme=radical&bg_color=080609&title_color=FF3B9D&icon_color=FF8BC2&text_color=FFFFFF&border_color=FF3B9D" />
+</a>
+
+</div>
+
+---
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&bg_color=080609&title_color=FF3B9D&icon_color=FF8BC2&text_color=FFFFFF&border_color=FF3B9D&hide_border=false" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical&background=080609&ring=FF3B9D&fire=FF8BC2&currStreakLabel=FF3B9D&sideLabels=FF8BC2&border=FF3B9D" />
+
+<br/><br/>
+
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&bg_color=080609&title_color=FF3B9D&text_color=FFFFFF&border_color=FF3B9D"/>
+
+</div>
+
+---
+
+<h2 align="center">🌸 CURRENTLY ON MY JOURNEY</h2>
+
+<div align="center">
+
+```text
+[01] Strengthening programming fundamentals
+[02] Exploring cybersecurity concepts
+[03] Improving networking knowledge
+[04] Building practical development projects
+[05] Growing into a future Security Analyst
+```
+
+</div>
+
+---
+
+<h2 align="center">💌 LET'S CONNECT</h2>
+
+<div align="center">
+
+I'm always excited to connect with people who love
+technology, creativity, and continuous learning.
+
+<br/>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-080609?style=for-the-badge&logo=github&logoColor=FF3B9D"/>
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+<img src="https://img.shields.io/badge/LinkedIn-080609?style=for-the-badge&logo=linkedin&logoColor=FF3B9D"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-080609?style=for-the-badge&logo=gmail&logoColor=FF3B9D"/>
+</a>
+
+<br/><br/>
+
+### ✨ "Dream in pink. Think in code. Build the future."
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF3B9D,50:5C1745,100:080609&height=120&section=footer"/>
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=FF3B9D&style=flat-square&label=PROFILE+VIEWS)
+
+</div>
