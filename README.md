@@ -1,37 +1,51 @@
-Act as a GitHub profile designer and Markdown expert. Create a README for my GitHub profile that is professional, clean and easy to scan in under 30 seconds.
+<div align="center">
+  <h1>Hi, I'm YOUR_NAME 👋</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=2563EB&center=true&vCenter=true&width=500&lines=YOUR_TARGET_ROLE;YOUR_MAIN_INTEREST" alt="Typing headline showing my role and interest">
+</div>
 
-MY DETAILS
-- Name: [your name]
-- GitHub username: [username]
-- Education: [course, university, year]
-- Target role: [e.g. web developer intern]
-- Skills I can use confidently: [list]
-- Skills I'm learning: [list]
-- Research interests: [list]
-- Projects (2-4): [name, problem it solves, tools used, my role, link]
-- Experience and achievements: [list, or "none yet"]
-- Contact: [email, LinkedIn, portfolio]
-- Preferred accent colour: [e.g. #2563EB]
+<h2>About Me</h2>
+<p>I study YOUR_COURSE at YOUR_UNIVERSITY. I'm interested in YOUR_INTEREST, and my goal is YOUR_CAREER_GOAL.</p>
 
-STRUCTURE (in this order)
-1. Header with my name and a one-line animated typing headline
-2. About Me (3-4 sentences)
-3. Featured Projects
-4. Technical Skills (icons or badges, grouped by category)
-5. Research Interests
-6. GitHub Statistics (at most 2 cards)
-7. Achievements
-8. Contact
+<h2>Featured Projects</h2>
+<table>
+  <tr>
+    <th>Project</th>
+    <th>What it does</th>
+    <th>Tools</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/YOUR_USERNAME/PROJECT_REPO">PROJECT_NAME</a></td>
+    <td>PROBLEM_IT_SOLVES</td>
+    <td>TOOLS_USED</td>
+  </tr>
+</table>
 
-RULES
-- Use only the details I gave. Never invent facts, numbers or links.
-- Leave out any section I have no information for.
-- Use only Markdown and HTML that GitHub renders. No JavaScript or custom CSS.
-- Make it readable in light mode, dark mode and on a phone.
-- Add alt text to every image.
-- Keep badges and animations minimal.
-- Use well-maintained image services, and tell me which ones could fail to load.
-- Write in plain, confident English without buzzwords.
+<h2>Technical Skills</h2>
+<!-- Edit the icon list to match your own skills -->
+<p><img src="https://skillicons.dev/icons?i=html,css,js,python,git" alt="Icons for HTML, CSS, JavaScript, Python and Git"></p>
+<p><b>Currently learning:</b> YOUR_LEARNING_SKILLS</p>
 
-OUTPUT
-First, ask me about anything important that is missing, and wait for my answer. Then give the complete README.md in one code block, followed by short setup steps. Before answering, check for broken tags and unfilled placeholders.
+<h2>Research Interests</h2>
+<ul>
+  <li>INTEREST_1</li>
+  <li>INTEREST_2</li>
+</ul>
+
+<h2>GitHub Statistics</h2>
+<!-- Public stats services can be slow or fail to load -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="My GitHub statistics">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" alt="My most used languages">
+</p>
+
+<h2>Achievements</h2>
+<ul>
+  <li>YOUR_ACHIEVEMENT (delete this section if you have none yet)</li>
+</ul>
+
+<h2>Contact</h2>
+<p>
+  <a href="mailto:YOUR_EMAIL">Email</a> |
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> |
+  <a href="YOUR_PORTFOLIO_URL">Portfolio</a>
+</p>
