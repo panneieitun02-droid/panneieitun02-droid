@@ -1,377 +1,166 @@
 
-<!-- ====================================================== -->
-<!--              PANN EI EI TUN | GITHUB PROFILE           -->
-<!--                 BLACK × NEON PINK THEME                 -->
-<!-- ====================================================== -->
-
 <div align="center">
 
-<!-- ANIMATED CYBERSECURITY HEADER -->
-<img src="banner.svg" width="100%" alt="Animated computer network and cybersecurity banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050505,50:42002F,100:FF1493&text=PANN%20EI%20EI%20TUN&fontSize=42&fontColor=FF69B4&fontAlignY=38&animation=twinkling&desc=COMPUTER%20SCIENCE%20%7C%20NETWORK%20%26%20SECURITY&descAlignY=60&descSize=14"/>
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,40:1A0713,100:FF2D95&height=180&section=header&text=PANN%20EI%20EI%20TUN&fontSize=48&fontColor=FFFFFF&fontAlignY=45&animation=fadeIn&stroke=FF2D95&strokeWidth=1" width="100%" alt="Pann Ei Ei Tun"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=900&color=FF2D95&center=true&vCenter=true&width=750&height=55&lines=Computer+Science+Student+%40+UTM;Computer+Network+%26+Security;Cybersecurity+Enthusiast;Educator+%7C+Youth+Leader;Learning+Today.+Securing+Tomorrow." alt="Animated introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=700&color=FF69B4&center=true&vCenter=true&width=650&lines=Hello%2C+World!;Computer+Science+Student+%40+UTM;Future+Security+Analyst;Exploring+Cybersecurity+%26+Networking;Building+%7C+Learning+%7C+Securing" />
 
 <br/>
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE+VISITORS&color=FF2D95&style=for-the-badge" alt="Profile visitors"/>
-</a>
-
-<br/><br/>
-
-<a href="#about-me">
-<img src="https://img.shields.io/badge/ABOUT_ME-FF2D95?style=for-the-badge&logo=github&logoColor=white" alt="About"/>
-</a>
-<a href="#education">
-<img src="https://img.shields.io/badge/EDUCATION-160B13?style=for-the-badge&logo=academia&logoColor=FF2D95" alt="Education"/>
-</a>
-<a href="#technical-skills">
-<img src="https://img.shields.io/badge/SKILLS-FF2D95?style=for-the-badge&logo=codeforces&logoColor=white" alt="Skills"/>
-</a>
-<a href="#experience">
-<img src="https://img.shields.io/badge/EXPERIENCE-160B13?style=for-the-badge&logo=briefcase&logoColor=FF2D95" alt="Experience"/>
-</a>
-<a href="#achievements">
-<img src="https://img.shields.io/badge/ACHIEVEMENTS-FF2D95?style=for-the-badge&logo=awards&logoColor=white" alt="Achievements"/>
-</a>
-<a href="#contact">
-<img src="https://img.shields.io/badge/CONTACT-160B13?style=for-the-badge&logo=gmail&logoColor=FF2D95" alt="Contact"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=ff1493&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-<!-- ABOUT ME -->
+## `01 // ABOUT ME`
 
-<h2 id="about-me">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"/>
-  ABOUT ME
-</h2>
+```bash
+┌──(pann㉿github)-[~]
+└─$ cat about_me.txt
 
-<img align="right" width="220" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation"/>
+Name       : Pann Ei Ei Tun
+Education  : Bachelor of Computer Science
+Speciality : Computer Network and Security
+University : Universiti Teknologi Malaysia
+Location   : Johor Bahru, Malaysia
 
-Hello! I'm **Pann Ei Ei Tun**, a Computer Science student at **Universiti Teknologi Malaysia (UTM)**, specialising in **Computer Network and Security**.
+Interests:
+  [+] Cybersecurity
+  [+] Network Security
+  [+] Web Development
+  [+] Programming
+  [+] Problem Solving
 
-Beyond technology, I have a strong passion for education, leadership development, youth empowerment, and cross-cultural collaboration.
+Current Status: Learning & Building
+```
 
-I enjoy combining technical knowledge with communication and leadership skills to create meaningful contributions to both digital and human communities.
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+- 🎓 Computer Science student at **UTM**
+- 🔐 Interested in cybersecurity and network security
+- 💻 Exploring software and web development
+- 🌐 Learning how systems communicate and stay secure
+- 🚀 Passionate about technology and continuous learning
 
 <br clear="right"/>
 
-<div align="center">
-
-| 🖤 CURRENT IDENTITY | 💗 MY DIRECTION |
-|:---:|:---:|
-| Computer Science Student | Future Security Analyst |
-| Educator & Mentor | Technology & Innovation |
-| Youth Leader | Lifelong Learning |
-| Creative Problem Solver | Continuous Growth |
-
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LOCATION-Johor_Bahru,_Malaysia-FF2D95?style=flat-square&logo=googlemaps&logoColor=white"/>
-  <img src="https://img.shields.io/badge/UNIVERSITY-UTM-FF2D95?style=flat-square"/>
-  <img src="https://img.shields.io/badge/FOCUS-Cybersecurity-FF2D95?style=flat-square"/>
-</p>
-
 ---
 
-<!-- EDUCATION -->
-
-<h2 id="education">🎓 EDUCATION</h2>
-
-<table width="100%">
-<tr>
-<td width="12%" align="center">🎓</td>
-<td>
-<b>Universiti Teknologi Malaysia (UTM)</b><br/>
-Bachelor of Computer Science<br/>
-Specialisation: Computer Network and Security<br/>
-<sub>Currently pursuing</sub>
-</td>
-</tr>
-<tr>
-<td align="center">📚</td>
-<td>
-<b>Albukhary International University (AIU)</b><br/>
-Foundation Studies in Computing<br/>
-<sub>2025</sub>
-</td>
-</tr>
-<tr>
-<td align="center">🏫</td>
-<td>
-<b>BEHS 1 Mingalar Taung Nyunt</b><br/>
-High School<br/>
-<sub>2020</sub>
-</td>
-</tr>
-</table>
-
----
-
-<!-- TECHNICAL SKILLS -->
-
-<h2 id="technical-skills">💻 TECHNICAL SKILLS & TECHNOLOGIES</h2>
+## `02 // TECH STACK`
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java&theme=dark" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,git,github,vscode,linux&theme=dark"/>
 
 <br/><br/>
 
-### Web Development
-
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="Web development"/>
-
-<br/><br/>
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Development tools"/>
-
-<br/><br/>
-
-</div>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-**🌐 Technical Interests**
-
-- Computer Networking
-- Cybersecurity Fundamentals
-- Network Security
-- Web Development
-- Software Development
-
-</td>
-<td width="50%" valign="top">
-
-**🛠️ Tools & Productivity**
-
-- Microsoft Office
-- Zoom
-- Google Meet
-- Cisco Webex
-- Git & GitHub
-
-</td>
-</tr>
-<tr>
-<td colspan="2">
-
-**✨ Professional & Interpersonal Skills**
-
-Public Speaking · Communication · Mentoring · Event Coordination · Teamwork · Leadership · Problem Solving
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>🌍 LANGUAGE PROFICIENCY</b></summary>
-<br/>
-
-| Language | Proficiency |
-|:---|:---|
-| Burmese | Native |
-| English | Advanced |
-| Korean | Intermediate |
-| Malay | Basic |
-
-</details>
-
----
-
-<!-- EXPERIENCE -->
-
-<h2 id="experience">💼 EXPERIENCE & LEADERSHIP</h2>
-
-<details open>
-<summary>
-<b>👩‍🏫 Freelance English Teacher | 2020–2026</b>
-</summary>
-<br/>
-
-- Taught English speaking, grammar, and pronunciation.
-- Conducted IELTS-style conversation practice.
-- Designed and adapted lessons according to individual student levels.
-- Facilitated both individual and group learning sessions.
-
-</details>
-
-<details>
-<summary>
-<b>💼 Sales Manager | Osaka Optical | 2020–2024</b>
-</summary>
-<br/>
-
-- Managed customer service and client relationships.
-- Supervised sales activities and daily operations.
-- Coordinated inventory and operational activities.
-- Developed communication and management skills.
-
-</details>
-
-<details>
-<summary>
-<b>🌱 Community Engagement & Volunteering</b>
-</summary>
-<br/>
-
-| Position | Organisation | Period |
-|:---|:---|:---|
-| Volunteer Teacher | AIU | 2024–2025 |
-| Event Management Representative | AIU Myanmar Student Association | 2024–2025 |
-| Committee Member | ASEAN Youth Camp, IAB | 2025 |
-| Coaching Assistant | Presentation Workshops for Malaysian STEM Students | 2025 |
-| English Conversation Club Member | American Center Yangon | 2023 |
-
-</details>
-
-<details>
-<summary>
-<b>🚀 Programmes & Professional Development</b>
-</summary>
-<br/>
-
-- ASEAN Student Mobility Programme — AEF (2025)
-- ASEAN Youth Camp — IAB (2025)
-- Youth Entrepreneurship Program — American Center Yangon (2024)
-- College and Career Readiness — University of Taxila (2024)
-- Essential Skills for Business Career — Strategy First University (2023)
-
-</details>
-
----
-
-<!-- ACHIEVEMENTS -->
-
-<h2 id="achievements">🏆 ACHIEVEMENTS & RECOGNITION</h2>
-
-<div align="center">
-
-<table width="100%">
-<tr>
-<td align="center" width="50%">
-<h1>🥈</h1>
-<b>Second Place</b><br/>
-Future Innovators Challenge
-</td>
-<td align="center" width="50%">
-<h1>🥈</h1>
-<b>Second Place</b><br/>
-Final Year Project
-</td>
-</tr>
-<tr>
-<td align="center">
-<h1>⭐</h1>
-<b>Dean's List</b><br/>
-Foundation Studies
-</td>
-<td align="center">
-<h1>🏅</h1>
-<b>Best Student of the Year</b><br/>
-2019–2020
-</td>
-</tr>
-</table>
-
-</div>
-
-<details>
-<summary><b>🎓 Scholarships & Educational Opportunities</b></summary>
-<br/>
-
-- Albukhary Foundation Scholarship
-- Islamic Development Bank (IsDB) Scholarship
-- Türkiye Bursları Scholarship
-
-</details>
-
----
-
-<!-- GITHUB STATISTICS -->
-
-<h2>📊 GITHUB ANALYTICS</h2>
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=080608&title_color=FF2D95&icon_color=FF8BC2&text_color=F5EAF0&ring_color=FF2D95&include_all_commits=true" alt="GitHub statistics"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=080608&title_color=FF2D95&text_color=F5EAF0" alt="Most used programming languages"/>
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark&hide_border=true&background=080608&ring=FF2D95&fire=FF8BC2&currStreakLabel=FF2D95&sideLabels=FF8BC2&dates=9B8995" alt="GitHub contribution streak"/>
+<img src="https://img.shields.io/badge/Cybersecurity-FF1493?style=for-the-badge&logo=hackthebox&logoColor=white"/>
+<img src="https://img.shields.io/badge/Networking-FF1493?style=for-the-badge&logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web_Development-FF1493?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 
 </div>
 
 ---
 
-<!-- CURRENT JOURNEY -->
-
-<h2>🌸 CURRENTLY ON MY JOURNEY</h2>
+## `03 // GITHUB STATISTICS`
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2500&pause=700&color=FF2D95&center=true&vCenter=true&width=650&height=120&lines=Strengthening+my+programming+foundation;Exploring+cybersecurity+and+networking;Developing+practical+software+projects;Growing+my+leadership+and+communication;Preparing+for+a+future+in+security" alt="Current learning journey"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&bg_color=050505&title_color=FF69B4&text_color=FFFFFF&icon_color=FF1493&border_color=FF1493"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&bg_color=050505&title_color=FF69B4&text_color=FFFFFF&border_color=FF1493"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&background=050505&border=FF1493&ring=FF69B4&fire=FF1493&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF69B4&sideLabels=FF69B4&dates=AAAAAA"/>
 
 </div>
 
 ---
 
-<!-- CONTACT -->
-
-<h2 id="contact">💌 LET'S CONNECT</h2>
+## `04 // CONTRIBUTION ACTIVITY`
 
 <div align="center">
 
-I'm always open to connecting with people who are passionate about technology, education, leadership, and creating positive change.
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=050505&color=FF69B4&line=FF1493&point=FFFFFF&area=true&hide_border=false"/>
 
-<br/><br/>
+<img width="100%" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+
+</div>
+
+---
+
+## `05 // EDUCATION`
+
+| Qualification | Institution | Year |
+|---|---|---|
+| Bachelor of Computer Science (Computer Network & Security) | UTM | Present |
+| Foundation Studies in Computing | AIU | 2025 |
+| High School | BEHS 1 Mingalar Taung Nyunt | 2020 |
+
+---
+
+## `06 // EXPERIENCE`
+
+<details>
+<summary><b>Freelance English Teacher (2020–2026)</b></summary>
+
+- Taught English speaking, grammar and pronunciation.
+- Conducted individual and group lessons.
+- Prepared learning materials and adapted teaching methods.
+
+</details>
+
+<details>
+<summary><b>Sales Manager — Osaka Optical (2020–2024)</b></summary>
+
+- Managed customer relationships and sales activities.
+- Assisted with inventory management and daily operations.
+- Developed communication and problem-solving skills.
+
+</details>
+
+---
+
+## `07 // LEADERSHIP & VOLUNTEERING`
+
+- AIU Volunteer Teacher (2024–2025)
+- Event Management Representative, AIU Myanmar Student Association (2024–2025)
+- Committee Member, ASEAN Youth Camp, IAB (2025)
+- Coaching Assistant, Malaysian STEM Presentation Workshops (2025)
+- English Conversation Club, American Center Yangon (2023)
+
+---
+
+## `08 // ACHIEVEMENTS`
+
+- Second Place — Future Innovators Challenge
+- Second Place — Final Year Project
+- Dean's List — Foundation Studies
+- Best Student of the Year (2019–2020)
+- Second Best Web Development Team — Innovatex Competition
+
+---
+
+## `09 // CONNECT WITH ME`
+
+<div align="center">
 
 <a href="mailto:panneieitun4002@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-FF2D95?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/EMAIL-FF1493?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+<img src="https://img.shields.io/badge/LINKEDIN-FF1493?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GITHUB-160B13?style=for-the-badge&logo=github&logoColor=FF2D95" alt="GitHub"/>
-</a>
-
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-<img src="https://img.shields.io/badge/LINKEDIN-FF2D95?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/GITHUB-FF1493?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-### 🖤 THINK BEYOND LIMITS.
-### 💗 BUILD WITH PURPOSE.
-### 🔐 SECURE THE FUTURE.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:FF1493,50:42002F,100:050505&section=footer&animation=twinkling"/>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=FF8BC2&center=true&vCenter=true&width=500&lines=Thank+you+for+visiting+my+profile!;Let's+learn%2C+grow+and+build+together." alt="Thank you message"/>
-
-</div>
-
-<!-- ANIMATED FOOTER -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D95,50:4A1232,100:000000&height=130&section=footer" width="100%" alt="Pink animated footer"/>
-
-<div align="center">
-<sub>© Pann Ei Ei Tun | Crafted with curiosity, creativity & passion.</sub>
 </div>
