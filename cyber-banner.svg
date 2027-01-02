@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">PINK.exe cyber profile banner</title>
+  <desc id="desc">A black cyberpunk banner with neon pink network lines, terminal text and a glowing title.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08080d"/><stop offset="1" stop-color="#19091b"/></linearGradient>
+    <linearGradient id="pink"><stop stop-color="#ff9bea"/><stop offset=".5" stop-color="#ff4fd8"/><stop offset="1" stop-color="#b51cff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#ff4fd8" stroke-opacity=".10" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <g fill="none" stroke="#ff4fd8" stroke-width="1.5" opacity=".65">
+    <path d="M0 70H170L210 110H330M0 290H130L175 245H280M930 45H1030L1080 95H1200M940 315H1050L1100 265H1200"/>
+    <path d="M850 0V65L900 115V175M1080 360V300L1030 250V205"/>
+  </g>
+  <g fill="#ff75df" filter="url(#glow)">
+    <circle cx="170" cy="70" r="3"/><circle cx="330" cy="110" r="3"/><circle cx="130" cy="290" r="3"/>
+    <circle cx="1030" cy="45" r="3"/><circle cx="1080" cy="95" r="3"/><circle cx="1050" cy="315" r="3"/>
+  </g>
+  <g font-family="monospace" fill="#ff83df" font-size="13" opacity=".75">
+    <text x="48" y="44">[ SYSTEM ONLINE ]</text>
+    <text x="48" y="326">NETWORK // SECURITY // DEVELOPMENT</text>
+    <text x="930" y="326">PORT: 443  |  ENCRYPTED</text>
+  </g>
+  <g transform="translate(600 150)" text-anchor="middle">
+    <text y="-30" font-family="monospace" font-size="17" letter-spacing="7" fill="#e9b7df">COMPUTER NETWORK &amp; SECURITY</text>
+    <text y="55" font-family="Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="3" fill="url(#pink)" filter="url(#glow)">PINK.exe</text>
+    <text y="91" font-family="monospace" font-size="16" letter-spacing="4" fill="#f5d7ef">LEARN  /  BUILD  /  SECURE</text>
+  </g>
+  <path d="M0 180H1200" stroke="#ff4fd8" stroke-opacity=".12"/>
+  <rect x="15" y="15" width="1170" height="330" rx="8" fill="none" stroke="#ff4fd8" stroke-opacity=".42"/>
+  <rect x="15" y="15" width="1170" height="330" rx="8" fill="none" stroke="#ff4fd8" stroke-width="1" stroke-dasharray="5 18" opacity=".5">
+    <animate attributeName="stroke-dashoffset" from="0" to="-92" dur="8s" repeatCount="indefinite"/>
+  </rect>
+</svg>
