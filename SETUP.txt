@@ -1,0 +1,16 @@
+PINK.exe GitHub profile setup
+
+1. Create a PUBLIC repository named exactly the same as your GitHub username.
+2. Replace every occurrence of YOUR_GITHUB_USERNAME in README.md with your actual username.
+3. Upload README.md, the assets folder, and .github/workflows/snake.yml, preserving the folder structure.
+4. Commit to the main branch.
+5. Open the repository's Actions tab and enable GitHub Actions if prompted.
+6. Run "Generate contribution snake" once using Run workflow. It will create/update the output branch.
+7. Your README's snake image should appear after the workflow completes.
+
+Notes:
+- The profile README is Markdown with embedded HTML/SVG, not a standalone HTML/CSS website.
+- GitHub may restrict some animated SVG features in certain contexts. The banner and terminal use lightweight SVG animation.
+- Update the sample project descriptions and add repository links when those projects are public.
+- GitHub stats/streak images are provided by third-party services and may occasionally be unavailable.
+- Remove or replace any social links you do not want to publish.
