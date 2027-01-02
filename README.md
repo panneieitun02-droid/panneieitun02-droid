@@ -2,7 +2,7 @@
 
 <!-- PINK.exe | Replace YOUR_GITHUB_USERNAME below with your GitHub username -->
 
-<img src="assets/cyber-banner.svg" width="100%" alt="PINK.exe — Computer Network and Security student">
+<img src="cyber-banner.svg" width="100%" alt="PINK.exe — Computer Network and Security student">
 
 <br>
 
